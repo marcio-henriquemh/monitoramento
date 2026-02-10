@@ -1,4 +1,4 @@
-# 🖥️ Monitoramento de Sistemas Operacionais com Docker
+# 🖥️ Monitoramento de Sistemas Operacionais com Docker no Linux
 
 ## 📌 Visão geral
 
@@ -20,8 +20,7 @@ O projeto demonstra como o monitoramento é essencial para:
 
 - Detectar gargalos de desempenho  
 - Identificar falhas antes da queda do sistema  
-- Garantir uso eficiente de CPU, memória e disco  
-- Reduzir o MTTR (Mean Time To Repair)  
+- Garantir uso eficiente de CPU, memória e disco    
 - Apoiar planejamento de capacidade  
 
 ---
@@ -85,15 +84,6 @@ Starvation de processos com baixa prioridade.
 
 ---
 
-## 4️⃣ Round Robin
-
-Cada processo recebe um **quantum de tempo**.
-
-Muito utilizado em sistemas interativos.
-
-### Vantagens
-- Justo e previsível
-- Evita starvation
 
 ---
 
