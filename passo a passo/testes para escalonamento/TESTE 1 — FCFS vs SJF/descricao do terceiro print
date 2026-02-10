@@ -1,0 +1,12 @@
+
+Idle ≈ 84%
+
+Busy total ≈ ~16%
+
+
+
+Mesmo com a CPU ociosa, existem processos aguardando execução.
+Isso mostra que o gargalo é o escalonamento e não a capacidade da CPU.
+
+uando executamos apenas processos curtos, o Load Average cai mais rápido.
+Isso simula o comportamento do SJF, que reduz o tempo médio de espera.

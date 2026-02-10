@@ -1,0 +1,11 @@
+Valores importantes:
+
+Runnable chegou a 7 processos
+
+Média ≈ 2 processos esperando CPU
+
+
+Aqui conseguimos ver diretamente a fila de processos prontos para execução.
+Em alguns momentos tivemos até 7 processos esperando CPU.
+
+Isso simula o comportamento do FCFS, onde processos aguardam sua vez.

@@ -1,0 +1,22 @@
+
+
+
+teste
+ comando: stress --cpu 6 --timeout 60
+ Cria 6 processos que consomem CPU intensamente.
+ Como há apenas 4 cores , os processos competem pela CPU.
+
+Round Robin (ou escalonador CFS no Linux)
+    O escalonador do Linux (CFS – Completely Fair Scheduler) distribui o tempo de CPU entre os processos de forma justa.
+    Nenhum processo monopoliza a CPU por muito tempo, pois cada um recebe uma fatia de tempo (time slice).
+
+No Grafana: CPU 100%
+    A CPU fica saturada porque há mais processos do que núcleos, mas o sistema continua responsivo porque:
+
+        O kernel gerencia a alternância entre processos rapidamente.
+
+        Processos de baixa prioridade (como os do stress) não travam processos do sistema ou do usuário.
+
+
+
+sso mostra que mesmo sob carga máxima de CPU, um sistema bem configurado com escalonador moderno (como o CFS) mantém a responsividade, pois o tempo de CPU é dividido de forma equilibrada

@@ -1,0 +1,46 @@
+descricao do teste
+
+
+TESTE 1 — FCFS vs SJF
+ gráficos:
+ Load Average
+
+Painel: Node Load
+
+👉 ESTE É O PRINCIPAL.
+
+O que mostrar:
+
+Load ↑ quando vários processos aguardam CPU
+
+No cenário FCFS o load fica alto por mais tempo
+
+Fala perfeita:
+
+“Load average representa o tamanho da fila de processos esperando CPU.”
+
+📈 2️⃣ CPU Usage total
+
+Painel: CPU Basic
+
+Mostra:
+
+CPU não necessariamente em 100%
+
+Mas fila de processos cresce
+
+💡 Insight importante:
+
+Sistema pode estar congestionado mesmo sem CPU 100%.
+
+Isso impressiona bastante.
+
+📈 3️⃣ Processes
+
+Painel: Total Processes
+
+Mostra:
+
+Número de processos ativos
+
+Picos quando você roda o script

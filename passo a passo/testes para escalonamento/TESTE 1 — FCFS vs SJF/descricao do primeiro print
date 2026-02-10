@@ -1,0 +1,12 @@
+Valores atuais:
+
+CPU Busy → ~17%
+
+Sys Load → ~23%
+
+RAM Used → ~90%
+
+
+
+ CPU NÃO está totalmente ocupada, porém o System Load está alto.
+Isso indica que existem processos aguardando CPU, ou seja, uma  fila de execução.
